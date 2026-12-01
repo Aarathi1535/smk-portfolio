@@ -1,0 +1,86 @@
+:root,
+[data-theme='dark'] {
+  --bg-primary: #131822;
+  --bg-secondary: #19202d;
+  --bg-tertiary: #1f2736;
+  --bg-nav: #0c1018;
+  --bg-elevated: #1b2230;
+
+  --text-primary: #ffffff;
+  --text-secondary: #a0aab8;
+  --text-muted: #6c7788;
+
+  --border-hairline: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  /* Signature Mint-Emerald Cyber Accent (from reference UI) */
+  --cyber-accent: #2ed47a;
+  --cyber-accent-hover: #4ae08f;
+  --cyber-subtle: rgba(46, 212, 122, 0.1);
+  --cyber-border: rgba(46, 212, 122, 0.38);
+
+  --ai-accent: #2ed47a;
+  --ai-accent-hover: #4ae08f;
+  --ai-subtle: rgba(46, 212, 122, 0.1);
+  --ai-border: rgba(46, 212, 122, 0.38);
+
+  --accent: var(--cyber-accent);
+  --accent-hover: var(--cyber-accent-hover);
+  --accent-subtle: var(--cyber-subtle);
+  --accent-border: var(--cyber-border);
+
+  --nav-backdrop: rgba(12, 16, 24, 0.92);
+  --grid-line: rgba(255, 255, 255, 0.03);
+}
+
+[data-theme='light'] {
+  --bg-primary: #f6f8fb;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #edf2f7;
+  --bg-nav: #ffffff;
+  --bg-elevated: #ffffff;
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+
+  --border-hairline: rgba(15, 23, 42, 0.1);
+  --border-strong: rgba(15, 23, 42, 0.2);
+
+  --cyber-accent: #16a34a;
+  --cyber-accent-hover: #15803d;
+  --cyber-subtle: rgba(22, 163, 74, 0.1);
+  --cyber-border: rgba(22, 163, 74, 0.35);
+
+  --ai-accent: #16a34a;
+  --ai-accent-hover: #15803d;
+  --ai-subtle: rgba(22, 163, 74, 0.1);
+  --ai-border: rgba(22, 163, 74, 0.35);
+
+  --accent: var(--cyber-accent);
+  --accent-hover: var(--cyber-accent-hover);
+  --accent-subtle: var(--cyber-subtle);
+  --accent-border: var(--cyber-border);
+
+  --nav-backdrop: rgba(255, 255, 255, 0.92);
+  --grid-line: rgba(15, 23, 42, 0.04);
+}
+
+:root {
+  --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --container-max: 1180px;
+  --container-pad: clamp(1.25rem, 4vw, 2.5rem);
+  --section-space: clamp(4rem, 7.5vw, 6.25rem);
+
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 160ms var(--ease-editorial);
+  --transition-base: 260ms var(--ease-editorial);
+}

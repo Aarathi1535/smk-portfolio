@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0C0D10" />
+  <!-- Subtle architectural grid lines -->
+  <line x1="80" y1="0" x2="80" y2="630" stroke="#1C1F26" stroke-width="1" />
+  <line x1="1120" y1="0" x2="1120" y2="630" stroke="#1C1F26" stroke-width="1" />
+  <line x1="0" y1="80" x2="1200" y2="80" stroke="#1C1F26" stroke-width="1" />
+  <line x1="0" y1="550" x2="1200" y2="550" stroke="#1C1F26" stroke-width="1" />
+
+  <!-- Accent corner mark -->
+  <rect x="80" y="80" width="6" height="48" fill="#D4914A" />
+
+  <!-- Eyebrow -->
+  <text x="112" y="112" fill="#D4914A" font-family="monospace" font-size="16" letter-spacing="3">
+    SOFTWARE ENGINEERING · AI SYSTEMS · CYBERSECURITY
+  </text>
+
+  <!-- Name -->
+  <text x="80" y="240" fill="#F2F0EA" font-family="sans-serif" font-size="60" font-weight="600" letter-spacing="-1.5">
+    Sai Mani Kumar Pemmanaboina
+  </text>
+
+  <!-- Role -->
+  <text x="80" y="302" fill="#9A9FA8" font-family="sans-serif" font-size="28" font-weight="400">
+    AI &amp; Backend Developer · Cybersecurity Engineer
+  </text>
+
+  <!-- Tagline -->
+  <text x="80" y="388" fill="#C9C6BE" font-family="sans-serif" font-size="24">
+    Building intelligent systems. Securing what matters.
+  </text>
+
+  <!-- Bottom metadata bar -->
+  <text x="80" y="516" fill="#7D828C" font-family="monospace" font-size="16" letter-spacing="1">
+    NEXTGEN EVAL · SECURESCAN · CLOUDSECURE · FINSOC
+  </text>
+  <text x="1120" y="516" text-anchor="end" fill="#D4914A" font-family="monospace" font-size="16">
+    github.com/saimani21
+  </text>
+</svg>

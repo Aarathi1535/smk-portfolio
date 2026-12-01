@@ -1,0 +1,334 @@
+.projects-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2.25rem;
+}
+
+.filter-tab {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  padding: 0.45rem 0.9rem;
+  background-color: transparent;
+  color: var(--text-secondary);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-xs);
+  transition: color var(--transition-fast), border-color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.filter-tab:hover {
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+}
+
+.filter-tab.is-active {
+  background-color: var(--cyber-subtle);
+  border-color: var(--cyber-border);
+  color: var(--cyber-accent);
+}
+
+.projects-editorial {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+/* 01 Flagship: NextGen Eval (AI Cyan Accent) */
+.project-ai-spread {
+  border: 1px solid var(--border-hairline);
+  border-top: 2px solid var(--ai-accent);
+  background-color: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+}
+
+@media (min-width: 980px) {
+  .project-ai-spread {
+    grid-template-columns: 1fr 1.15fr;
+    gap: 3rem;
+    align-items: start;
+  }
+}
+
+.project-index-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.project-cat-ai {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ai-accent);
+}
+
+.project-cat-cyber {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cyber-accent);
+}
+
+.project-badge-ai {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--ai-border);
+  background-color: var(--ai-subtle);
+  color: var(--ai-accent);
+  border-radius: var(--radius-xs);
+}
+
+.project-badge-cyber {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--cyber-border);
+  background-color: var(--cyber-subtle);
+  color: var(--cyber-accent);
+  border-radius: var(--radius-xs);
+}
+
+.project-title-link {
+  display: inline-block;
+  transition: color var(--transition-fast);
+}
+
+.project-ai-spread .project-title-link:hover {
+  color: var(--ai-accent);
+}
+
+.project-cyber-panel .project-title-link:hover,
+.project-topo-card .project-title-link:hover {
+  color: var(--cyber-accent);
+}
+
+.project-title-lg {
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 2.8vw, 2.25rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  margin: 0 0 0.4rem;
+}
+
+.project-subtitle {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin: 0 0 1.15rem;
+}
+
+.project-overview {
+  color: var(--text-secondary);
+  margin: 0 0 1.5rem;
+  line-height: 1.72;
+}
+
+.project-metrics-strip {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  padding-block: 1.15rem;
+  border-top: 1px solid var(--border-hairline);
+  border-bottom: 1px solid var(--border-hairline);
+  margin-bottom: 1.5rem;
+}
+
+.metric-val {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 2.8vw, 2.3rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--ai-accent);
+  line-height: 1;
+  margin: 0 0 0.3rem;
+}
+
+.metric-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-primary);
+  margin: 0 0 0.15rem;
+}
+
+.metric-ctx {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1.65rem;
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.figure-caption {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  margin: 0.65rem 0 0;
+  letter-spacing: 0.04em;
+}
+
+/* 02 Security Feature: SecureScan (Emerald Cyber Accent) */
+.project-cyber-panel {
+  border: 1px solid var(--border-hairline);
+  border-top: 2px solid var(--cyber-accent);
+  background-color: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  padding: clamp(1.5rem, 3.2vw, 2.4rem);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.25rem;
+}
+
+@media (min-width: 900px) {
+  .project-cyber-panel {
+    grid-template-columns: 1.15fr 1fr;
+    gap: 3rem;
+    align-items: center;
+  }
+}
+
+.cyber-terminal {
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-primary);
+  border-radius: var(--radius-xs);
+  overflow: hidden;
+}
+
+.cyber-terminal-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.55rem 0.9rem;
+  background-color: var(--bg-tertiary);
+  border-bottom: 1px solid var(--border-hairline);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.cyber-terminal-cmd {
+  color: var(--cyber-accent);
+}
+
+.cyber-terminal-body {
+  padding: 0.75rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.cyber-trace-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.45rem 0;
+  border-bottom: 1px dashed var(--border-hairline);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-primary);
+}
+
+.cyber-trace-row:last-child {
+  border-bottom: none;
+}
+
+.cyber-trace-num {
+  font-size: 0.6875rem;
+  color: var(--cyber-accent);
+  flex-shrink: 0;
+}
+
+.btn-cyber {
+  background-color: var(--cyber-accent);
+  color: #07090d;
+  border-color: var(--cyber-accent);
+}
+
+.btn-cyber:hover {
+  background-color: var(--cyber-accent-hover);
+  border-color: var(--cyber-accent-hover);
+}
+
+/* 03 & 04: CloudSecure & FinSOC Technical Topology Cards */
+.project-secondary-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+}
+
+@media (min-width: 820px) {
+  .project-secondary-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.project-topo-card {
+  border: 1px solid var(--border-hairline);
+  border-top: 2px solid var(--cyber-accent);
+  background-color: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.35rem;
+  transition: border-color var(--transition-fast);
+}
+
+.project-topo-card:hover {
+  border-color: var(--cyber-border);
+}
+
+.project-title-md {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0.35rem 0 0.3rem;
+}
+
+.mini-flow-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.75rem 0.9rem;
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-xs);
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  color: var(--text-secondary);
+}
+
+.mini-flow-arrow {
+  color: var(--cyber-accent);
+}

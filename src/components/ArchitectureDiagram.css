@@ -1,0 +1,233 @@
+.arch-wrapper {
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-secondary);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.arch-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.9rem 1.25rem;
+  border-bottom: 1px solid var(--border-hairline);
+  background-color: var(--bg-tertiary);
+}
+
+.arch-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.arch-hint {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--accent);
+}
+
+.arch-canvas {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  background-image: linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Two-branch convergence layout for NextGen Eval */
+.arch-branches {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+@media (min-width: 720px) {
+  .arch-branches {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+}
+
+.arch-branch-col {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.6rem;
+}
+
+.arch-branch-tag {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.15rem;
+}
+
+.arch-arrow-down {
+  display: flex;
+  justify-content: center;
+  color: var(--text-muted);
+  padding-block: 0.1rem;
+}
+
+.arch-converge-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--accent);
+}
+
+.arch-converge-line {
+  flex: 1;
+  height: 1px;
+  background-color: var(--accent-border);
+}
+
+.arch-converge-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  max-width: 620px;
+  margin-inline: auto;
+}
+
+/* Linear flow for SecureScan / CloudSecure / FinSOC */
+.arch-linear {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.arch-linear-step {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+/* Node button */
+.arch-node {
+  width: 100%;
+  text-align: left;
+  padding: 0.95rem 1.15rem;
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-xs);
+  color: var(--text-primary);
+  transition: border-color var(--transition-fast), background-color var(--transition-fast),
+    transform var(--transition-fast);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.arch-node:hover {
+  border-color: var(--border-strong);
+  background-color: var(--bg-elevated);
+}
+
+.arch-node.is-selected {
+  border-color: var(--accent);
+  background-color: var(--accent-subtle);
+}
+
+.arch-node-title {
+  font-family: var(--font-display);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 0.2rem;
+}
+
+.arch-node-sub {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.arch-node-badge {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: var(--accent);
+  flex-shrink: 0;
+  padding-top: 0.15rem;
+}
+
+/* Inspector panel */
+.arch-inspector {
+  border-top: 1px solid var(--border-hairline);
+  background-color: var(--bg-primary);
+  padding: 1.25rem clamp(1.25rem, 3vw, 2rem);
+}
+
+.arch-inspector-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.arch-inspector-title {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0;
+  color: var(--text-primary);
+}
+
+.arch-inspector-sub {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--accent);
+}
+
+.arch-inspector-desc {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  margin: 0 0 0.9rem;
+  max-width: 72ch;
+}
+
+.arch-io-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.arch-io-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.arch-io-label {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin-right: 0.25rem;
+}
+
+.arch-io-chip {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 0.18rem 0.5rem;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-xs);
+  color: var(--text-secondary);
+}

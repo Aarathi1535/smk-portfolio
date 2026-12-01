@@ -1,0 +1,75 @@
+.skills-domains {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 820px) {
+  .skills-domains {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.75rem;
+  }
+}
+
+.skill-domain-card {
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-secondary);
+  border-radius: var(--radius-sm);
+  padding: 1.5rem 1.75rem;
+}
+
+.skill-domain-card--ai {
+  border-top: 2px solid var(--ai-accent);
+}
+
+.skill-domain-card--cyber {
+  border-top: 2px solid var(--cyber-accent);
+}
+
+.skill-domain-title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 1.15rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.skill-domain-code {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.skill-subgroups {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.skills-cat {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 0 0 0.55rem;
+}
+
+.skill-domain-card--ai .skills-cat {
+  color: var(--ai-accent);
+}
+
+.skill-domain-card--cyber .skills-cat {
+  color: var(--cyber-accent);
+}
+
+.skills-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
